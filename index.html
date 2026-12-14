@@ -15,8 +15,14 @@
 .project-notes{width:100%;margin:0 0 18px;padding:8px 0;border-block:1px solid var(--line)}
 .project-notes summary{cursor:pointer;padding:7px 0;font-size:.9rem;font-weight:700}
 .project-notes p{margin:4px 0 8px;color:var(--muted);max-width:57ch}
-.practice{margin:0 0 26px;padding:0 0 0 20px;color:var(--muted)}
-.practice li+li{margin-top:7px}
+.skills{padding-block:clamp(45px,7vw,70px);border-bottom:1px solid var(--line)}
+.skill-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(22px,5vw,55px);margin-top:25px}
+.skill-group{border-top:1px solid var(--line);padding:19px 0}
+.skill-group h3{font-size:1.24rem}
+.skill-group ul{display:flex;flex-wrap:wrap;gap:6px;margin:11px 0 10px;padding:0;list-style:none}
+.skill-group li{border:1px solid var(--line);padding:3px 10px;border-radius:999px;font-size:.85rem}
+.skill-group p{margin:0;color:var(--muted);font-size:.91rem}
+@media(max-width:570px){.skill-grid{grid-template-columns:1fr}}
 .history>h3{font-size:1.19rem;margin-bottom:12px}
 </style>
 <script src="script.js" defer></script>
@@ -25,7 +31,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="mast wrap">
   <a class="brand" href="#prologue" aria-label="Muqeet Mahmood, home"><span class="mark">M<span>.</span></span><span>MUQEET<br>MAHMOOD</span></a>
-  <nav aria-label="Main"><a href="#work">Work</a><a href="#experience">About</a><a href="#transmission">Contact <span class="out" aria-hidden="true"></span></a></nav>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">About</a><a href="#transmission">Contact <span class="out" aria-hidden="true"></span></a></nav>
 </header>
 <main id="main">
   <section class="hero wrap" id="prologue" aria-labelledby="hero-title">
@@ -101,11 +107,6 @@
       <div class="about-copy">
         <p>I like projects where I can trace the whole path: from an input someone recognizes, through the logic, to a result they can question.</p>
         <p>Before university, I spent two years as Director Technical of my A-Level Robotics Society and helped host Robofest. I was also a physics teaching assistant. I still bring that teaching instinct to my projects: a simulator or a calculator should help you understand what happens, not just give you an output.</p>
-        <div id="matrix"><p class="eyebrow">HOW I WORK</p><ul class="practice">
-          <li><strong>Product and full-stack:</strong> Flutter and Dart for calculators; React, FastAPI, and MySQL for workflows.</li>
-          <li><strong>Applied AI:</strong> Python, TensorFlow, and OpenCV for experiments I can explain and measure.</li>
-          <li><strong>Systems:</strong> React and TypeScript for network simulations; Qiskit for learning how quantum circuits behave.</li>
-        </ul></div>
       </div>
       <div class="history" id="education">
         <h3>Education &amp; experience</h3>
@@ -115,8 +116,17 @@
       </div>
     </div>
   </section>
+  <section class="skills wrap" id="skills" aria-labelledby="skills-title">
+    <div class="section-head"><p class="eyebrow">03 / TOOLKIT</p><h2 id="skills-title">Technical skills<span>.</span></h2><p>Tools I’ve used in real projects, with examples you can inspect.</p></div>
+    <div class="skill-grid" id="matrix">
+      <div class="skill-group"><h3>Full-stack development</h3><ul><li>React</li><li>TypeScript</li><li>Node.js</li><li>Express</li><li>FastAPI</li><li>REST APIs</li><li>MySQL</li><li>Socket.IO</li></ul><p>Patient intake workflow in <a href="https://github.com/CareFlow-AutonomusHealthcare/careflow-healthcare-system">CareFlow</a>.</p></div>
+      <div class="skill-group"><h3>Mobile &amp; web apps</h3><ul><li>Flutter</li><li>Dart</li><li>Android builds</li><li>Responsive UI</li><li>GitHub Actions</li><li>Vercel</li></ul><p>Cross-platform calculators and planners in <a href="https://github.com/Muqeet04/spinning-calculator">MM Spinning Calculator</a>.</p></div>
+      <div class="skill-group"><h3>Applied AI &amp; data</h3><ul><li>Python</li><li>TensorFlow</li><li>Keras</li><li>OpenCV</li><li>Model evaluation</li><li>Excel automation</li></ul><p>See <a href="https://github.com/Muqeet04/Traffic-Sign-Recognition">Traffic Sign Recognition</a> and <a href="https://github.com/Muqeet04/research-tool">LitReview Automator</a>.</p></div>
+      <div class="skill-group"><h3>Systems &amp; simulation</h3><ul><li>C++</li><li>Object-oriented programming</li><li>TCP/UDP</li><li>Network simulation</li><li>Qiskit</li></ul><p>Explore the <a href="https://github.com/Muqeet04/tcp-congestion-control-explorer">TCP simulator</a> and <a href="https://github.com/Muqeet04/quantum-computing-projects">quantum circuit experiments</a>.</p></div>
+    </div>
+  </section>
   <section class="contact wrap" id="transmission" aria-labelledby="contact-title"><div>
-    <p class="eyebrow">03 / CONTACT</p><h2 id="contact-title">Let’s talk<span>.</span></h2><p>I’m interested in full-stack and applied AI internships in Pakistan or on remote teams. If a project here caught your eye, I’m happy to walk through the code and what I’d improve next.</p>
+    <p class="eyebrow">04 / CONTACT</p><h2 id="contact-title">Let’s talk<span>.</span></h2><p>I’m interested in full-stack and applied AI internships in Pakistan or on remote teams. If a project here caught your eye, I’m happy to walk through the code and what I’d improve next.</p>
     <div class="actions"><a class="button primary" href="mailto:muqeetmahmood8@gmail.com">Send me an email <span class="out" aria-hidden="true"></span></a><a class="button secondary" href="https://www.linkedin.com/in/muqeet-mahmood-30a62b334/">LinkedIn <span class="out" aria-hidden="true"></span></a></div>
   </div></section>
 </main>
