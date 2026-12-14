@@ -1,19 +1,10 @@
-# Muqeet Mahmood’s Portfolio
+# Muqeet Mahmood — Build Notes
 
-A static portfolio site showcasing AI, computer vision and software development projects.
+The static source for [Muqeet Mahmood’s portfolio](https://portfolio-two-alpha-58.vercel.app/), featuring software, applied AI, and systems projects.
 
-## Preview locally
+Run `python3 -m http.server 8000` in this folder and open `http://localhost:8000`. No build step or external assets are required. Vercel serves the repository root. Project filter buttons use vanilla JavaScript; the full portfolio remains readable with JavaScript disabled.
 
-Open [`index.html`](index.html) in a browser, or serve the repository folder:
-
-```sh
-python3 -m http.server 8000
-```
-
-Open `http://localhost:8000`. No Node.js build is required. The page loads Tailwind and fonts from external CDNs, so use an internet connection for the full styling.
-
-## Files
-
-- [`index.html`](index.html): page content and Tailwind theme configuration.
-- [`style.css`](style.css): custom styles.
-- [`script.js`](script.js): interactive effects.
+- `index.html`: site content, project links, and diagrams.
+- `style.css`: responsive layout, palette, and accessible interaction states.
+- `script.js`: progressive enhancement for project filters.
+- `mark.svg`: favicon.
