@@ -11,6 +11,14 @@
 <meta property="og:url" content="https://portfolio-two-alpha-58.vercel.app/">
 <link rel="icon" type="image/svg+xml" href="mark.svg">
 <link rel="stylesheet" href="style.css">
+<style>
+.project-notes{width:100%;margin:0 0 18px;padding:8px 0;border-block:1px solid var(--line)}
+.project-notes summary{cursor:pointer;padding:7px 0;font-size:.9rem;font-weight:700}
+.project-notes p{margin:4px 0 8px;color:var(--muted);max-width:57ch}
+.practice{margin:0 0 26px;padding:0 0 0 20px;color:var(--muted)}
+.practice li+li{margin-top:7px}
+.history>h3{font-size:1.19rem;margin-bottom:12px}
+</style>
 <script src="script.js" defer></script>
 </head>
 <body>
@@ -24,8 +32,8 @@
     <div class="hero-copy">
       <p class="eyebrow"><span class="signal"></span> Developer portfolio <span class="hero-index">/ 01</span></p>
       <h1 id="hero-title">Hi, I’m Muqeet<span>.</span></h1>
-      <p class="hero-line">I build software and test the ideas behind it.</p>
-      <p class="hero-text">I’m a computer science student at FAST-NUCES Peshawar. My projects range from cotton-mill production planning to tools that help people review research and understand how networks behave.</p>
+      <p class="hero-line">I build tools that make technical work easier to check.</p>
+      <p class="hero-text">I’m a computer science student at FAST-NUCES Peshawar. I build Flutter tools for cotton-spinning calculations, Python workflows for research, and browser labs for ideas like TCP congestion control. I like making the steps behind an answer as visible as the answer itself.</p>
       <div class="actions"><a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="button secondary" href="https://github.com/Muqeet04">GitHub <span class="out" aria-hidden="true"></span></a></div>
     </div>
     <figure class="hero-art">
@@ -44,7 +52,7 @@
 
   <section class="work wrap" id="work" aria-labelledby="work-title">
     <span class="anchor" id="vision"></span>
-    <div class="section-head"><p class="eyebrow">01 / PROJECTS</p><h2 id="work-title">Selected work<span>.</span></h2><p>What I built, what I tested, and where to find the code.</p></div>
+    <div class="section-head"><p class="eyebrow">01 / PROJECTS</p><h2 id="work-title">Selected work<span>.</span></h2><p>Six projects across software, applied AI, and systems. Open the build notes to see the decisions and trade-offs behind each one.</p></div>
     <div class="filters" role="group" aria-label="Filter projects" hidden>
       <button type="button" data-filter="all" aria-pressed="true">All work</button>
       <button type="button" data-filter="software" aria-pressed="false">Software</button>
@@ -60,28 +68,28 @@
           <svg viewBox="0 0 460 105" preserveAspectRatio="none"><path d="M0 88C79 88 73 34 145 34S213 71 272 58 363 24 460 10M0 100C83 100 88 49 145 49S218 84 274 72 365 39 460 25" fill="none" stroke="currentColor" stroke-width="2"/></svg>
           <small>PROCESS SKETCH / NOT TO SCALE</small>
         </div>
-        <div class="project-copy"><p class="eyebrow">01 / Flutter · Dart</p><h3>MM Spinning Calculator</h3><p>A production and waste calculator for cotton-spinning mills. Two planners help compare production across departments, from carding to ring spinning.</p>
+        <div class="project-copy"><p class="eyebrow">01 / Flutter · Dart</p><h3>MM Spinning Calculator</h3><p>A production and waste calculator for cotton-spinning mills. Two planners help compare production across departments, from carding to ring spinning.</p><details class="project-notes"><summary>How the planners work</summary><p>I built two planning workflows in Flutter. One estimates department output from equipment and shift inputs; the other starts from a ring-spinning target and works backward through earlier stages. I’m treating built-in allowances as assumptions to validate with mills, not universal settings.</p></details>
         <div class="project-links"><a href="https://spinning-calculator.vercel.app/">Try the calculator <span class="out" aria-hidden="true"></span></a><a href="https://github.com/Muqeet04/spinning-calculator">Source <span class="out" aria-hidden="true"></span></a></div></div>
       </article>
       <article class="project" data-topic="ai software">
         <div class="project-art paper" aria-hidden="true"><span>02 / RESEARCH WORKFLOW</span><div class="paper-stack"><b>PDF</b><i class="right"></i><b>XLSX</b></div><small>SOURCE → QUOTE → ROW</small></div>
-        <div class="project-copy"><p class="eyebrow">02 / Python · Excel</p><h3>LitReview Automator</h3><p>Turns paper references into a literature-review workbook, with quotes and page references researchers can check against the original papers.</p><div class="project-links"><a href="https://github.com/Muqeet04/research-tool">Source <span class="out" aria-hidden="true"></span></a></div></div>
+        <div class="project-copy"><p class="eyebrow">02 / Python · Excel</p><h3>LitReview Automator</h3><p>Turns paper references into a literature-review workbook, with quotes and page references researchers can check against the original papers.</p><details class="project-notes"><summary>How to check a workbook row</summary><p>The tool is designed to turn a reference list into structured Excel rows. The value is in what a reader can verify: the source link, excerpt, and page reference where available. A row is a starting point for reviewing the paper, not a replacement for reading it.</p></details><div class="project-links"><a href="https://github.com/Muqeet04/research-tool">Source <span class="out" aria-hidden="true"></span></a></div></div>
       </article>
       <article class="project" data-topic="ai">
         <div class="project-art vision" aria-hidden="true"><span>03 / COMPUTER VISION</span><div class="target"><b>30</b></div><small>ILLUSTRATION / TRAFFIC SIGN CLASSIFICATION</small></div>
-        <div class="project-copy"><p class="eyebrow">03 / TensorFlow · OpenCV</p><h3>Traffic Sign Recognition</h3><p>A CNN for classifying German traffic signs. The project notebook reports 96.22% test accuracy on GTSRB.</p><div class="project-links"><a href="https://github.com/Muqeet04/Traffic-Sign-Recognition">Source and notebook <span class="out" aria-hidden="true"></span></a></div></div>
+        <div class="project-copy"><p class="eyebrow">03 / TensorFlow · OpenCV</p><h3>Traffic Sign Recognition</h3><p>A CNN for classifying German traffic signs. The project notebook reports 96.22% test accuracy on GTSRB.</p><details class="project-notes"><summary>What the benchmark means</summary><p>I trained a convolutional model on GTSRB, a labeled dataset of German traffic signs. The linked notebook reports 96.22% on its test split. That number is from the notebook experiment, not a live camera or road test.</p></details><div class="project-links"><a href="https://github.com/Muqeet04/Traffic-Sign-Recognition">Source and notebook <span class="out" aria-hidden="true"></span></a></div></div>
       </article>
       <article class="project" data-topic="systems">
         <div class="project-art tcp" aria-hidden="true"><span>04 / NETWORK SIMULATION</span><svg viewBox="0 0 420 110"><path d="M12 98h400M18 10v90" fill="none" stroke="#a3aaa0"/><path d="M18 95l23-8 23-17 23-24 35-7 39-8 40-8v36l39-7 39-9 35-7 40-8 40-7" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></svg><small>CONGESTION WINDOW / SCHEMATIC</small></div>
-        <div class="project-copy"><p class="eyebrow">04 / React · TypeScript</p><h3>TCP Congestion Control Explorer</h3><p>An interactive simulator for exploring how packet loss changes TCP’s congestion window, with a Reno lab and practice questions.</p><div class="project-links"><a href="https://tcp-congestion-control-explorer.vercel.app/">Open the simulator <span class="out" aria-hidden="true"></span></a><a href="https://github.com/Muqeet04/tcp-congestion-control-explorer">Source <span class="out" aria-hidden="true"></span></a></div></div>
+        <div class="project-copy"><p class="eyebrow">04 / React · TypeScript</p><h3>TCP Congestion Control Explorer</h3><p>An interactive simulator for exploring how packet loss changes TCP’s congestion window, with a Reno lab and practice questions.</p><details class="project-notes"><summary>A scenario you can try</summary><p>Run the Reno loss demo and compare a timeout with duplicate acknowledgments. Watch how each event changes the congestion window. I paired the graph with a quiz so you can predict the next step before checking it. The graph is a simulation, not a packet capture.</p></details><div class="project-links"><a href="https://tcp-congestion-control-explorer.vercel.app/">Open the simulator <span class="out" aria-hidden="true"></span></a><a href="https://github.com/Muqeet04/tcp-congestion-control-explorer">Source <span class="out" aria-hidden="true"></span></a></div></div>
       </article>
       <article class="project" data-topic="systems">
         <div class="project-art quantum" aria-hidden="true"><span>05 / QUANTUM LEARNING LAB</span><div class="circuit"><span><b>H</b></span><span><b><i class="gate-target"></i></b></span></div><small>HADAMARD / BELL PAIR / GHZ</small></div>
-        <div class="project-copy"><p class="eyebrow">05 / Python · Qiskit</p><h3>Quantum Computing Projects</h3><p>Small experiments in interference and entanglement. Project 1 simulates a quantum coin, Bell pairs and a three-qubit GHZ state.</p><div class="project-links"><a href="https://github.com/Muqeet04/quantum-computing-projects">Code and plots <span class="out" aria-hidden="true"></span></a></div></div>
+        <div class="project-copy"><p class="eyebrow">05 / Python · Qiskit</p><h3>Quantum Computing Projects</h3><p>Small experiments in interference and entanglement. Project 1 simulates a quantum coin, Bell pairs and a three-qubit GHZ state.</p><details class="project-notes"><summary>Start with a quantum coin</summary><p>One Hadamard gate gives a simulated 50/50 measurement; two return a qubit that starts at zero to zero in the ideal model. I also plot correlated outcomes for two- and three-qubit circuits. The plots come from a simulator, not quantum hardware.</p></details><div class="project-links"><a href="https://github.com/Muqeet04/quantum-computing-projects">Code and plots <span class="out" aria-hidden="true"></span></a></div></div>
       </article>
       <article class="project" data-topic="software">
         <div class="project-art intake" aria-hidden="true"><span>06 / TEAM PROJECT</span><div class="paper-stack"><b>UI</b><i class="right"></i><b>API</b></div><small>REACT → FASTAPI → MYSQL</small></div>
-        <div class="project-copy"><p class="eyebrow">06 / React · FastAPI · MySQL</p><h3>CareFlow</h3><p>I built the patient intake workflow for staff coordinators, wiring a React form to the backend. A three-person database systems project using synthetic data.</p><div class="project-links"><a href="https://github.com/CareFlow-AutonomusHealthcare/careflow-healthcare-system">Team repository <span class="out" aria-hidden="true"></span></a></div></div>
+        <div class="project-copy"><p class="eyebrow">06 / React · FastAPI · MySQL</p><h3>CareFlow</h3><p>I built the patient intake workflow for staff coordinators, wiring a React form to the backend. A three-person database systems project using synthetic data.</p><details class="project-notes"><summary>My part of the team project</summary><p>I built the staff coordinator’s patient intake screen and connected it to our FastAPI backend and MySQL database. That was my contribution within a three-person databases project. The prototype uses synthetic records and was not a clinical deployment.</p></details><div class="project-links"><a href="https://github.com/CareFlow-AutonomusHealthcare/careflow-healthcare-system">Team repository <span class="out" aria-hidden="true"></span></a></div></div>
       </article>
     </div>
     <p class="more-work"><a href="https://github.com/Muqeet04">More projects on GitHub <span class="out" aria-hidden="true"></span></a></p>
@@ -90,18 +98,25 @@
   <section class="about wrap" id="experience" aria-labelledby="about-title">
     <div class="section-head"><p class="eyebrow">02 / BACKGROUND</p><h2 id="about-title">About me<span>.</span></h2></div>
     <div class="about-grid">
-      <div class="about-copy"><p>I’m interested in the point where an algorithm becomes a tool someone can use. I like building the interface, tracing what happens behind it, and making the result easy to check.</p>
-      <div id="matrix"><p class="eyebrow">TOOLS I USE</p><ul class="stack"><li>Python</li><li>React</li><li>Flutter</li><li>FastAPI</li><li>Node.js</li><li>MySQL</li><li>TensorFlow</li><li>OpenCV</li></ul></div></div>
+      <div class="about-copy">
+        <p>I like projects where I can trace the whole path: from an input someone recognizes, through the logic, to a result they can question.</p>
+        <p>Before university, I spent two years as Director Technical of my A-Level Robotics Society and helped host Robofest. I was also a physics teaching assistant. I still bring that teaching instinct to my projects: a simulator or a calculator should help you understand what happens, not just give you an output.</p>
+        <div id="matrix"><p class="eyebrow">HOW I WORK</p><ul class="practice">
+          <li><strong>Product and full-stack:</strong> Flutter and Dart for calculators; React, FastAPI, and MySQL for workflows.</li>
+          <li><strong>Applied AI:</strong> Python, TensorFlow, and OpenCV for experiments I can explain and measure.</li>
+          <li><strong>Systems:</strong> React and TypeScript for network simulations; Qiskit for learning how quantum circuits behave.</li>
+        </ul></div>
+      </div>
       <div class="history" id="education">
-        <div><p class="eyebrow">EDUCATION / CURRENT</p><h3>FAST-NUCES Peshawar</h3><p>BS Computer Science</p></div>
-        <div><p class="eyebrow">EXPERIENCE / 2026</p><h3>RankSol</h3><p>Computer vision and AI integration internship</p></div>
-        <div><p class="eyebrow">EXPERIENCE / 2026</p><h3>Elevvo Pathways</h3><p>Machine Learning Internship Program</p></div>
-        <div><p class="eyebrow">EXPERIENCE / 2025</p><h3>DevelopersHub Corporation</h3><p>Software development internship · <a href="https://github.com/Muqeet04/task-management-system">TaskFlow source <span class="out" aria-hidden="true"></span></a></p></div>
+        <h3>Education &amp; experience</h3>
+        <div><p class="eyebrow">EDUCATION / CURRENT</p><h3>FAST-NUCES Peshawar</h3><p>BS Computer Science. My portfolio includes work from databases and computer networks alongside independent projects in Flutter and quantum computing.</p></div>
+        <div><p class="eyebrow">EXPERIENCE / 2026</p><h3>RankSol</h3><p>Computer vision and AI integration internship.</p></div>
+        <div><p class="eyebrow">EXPERIENCE / 2026</p><h3>Elevvo Pathways</h3><p>Completed the Machine Learning Internship Program. My <a href="https://github.com/Muqeet04/Movie-Recommendation-System">movie-similarity project</a> uses MovieLens, dimensionality reduction, and a Streamlit interface.</p></div>
       </div>
     </div>
   </section>
   <section class="contact wrap" id="transmission" aria-labelledby="contact-title"><div>
-    <p class="eyebrow">03 / CONTACT</p><h2 id="contact-title">Let’s talk<span>.</span></h2><p>For software engineering or applied AI internships, collaborations, or questions about a project:</p>
+    <p class="eyebrow">03 / CONTACT</p><h2 id="contact-title">Let’s talk<span>.</span></h2><p>I’m interested in full-stack and applied AI internships in Pakistan or on remote teams. If a project here caught your eye, I’m happy to walk through the code and what I’d improve next.</p>
     <div class="actions"><a class="button primary" href="mailto:muqeetmahmood8@gmail.com">Send me an email <span class="out" aria-hidden="true"></span></a><a class="button secondary" href="https://www.linkedin.com/in/muqeet-mahmood-30a62b334/">LinkedIn <span class="out" aria-hidden="true"></span></a></div>
   </div></section>
 </main>
